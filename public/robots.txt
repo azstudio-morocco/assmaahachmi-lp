@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /thank-you
+Disallow: /confirmation
+
+Sitemap: https://assmaahachmi.com/sitemap.xml
